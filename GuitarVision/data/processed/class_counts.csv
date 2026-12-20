@@ -1,0 +1,43 @@
+split,category,image_count
+test,acoustic guitar,5
+test,classical guitar,9
+test,dean ml,14
+test,fender jazzmaster jaguar,18
+test,fender mustang,23
+test,fender stratocaster,18
+test,fender telecaster,18
+test,gibson explorer,3
+test,gibson firebird,21
+test,gibson flying v,16
+test,gibson les paul,17
+test,gibson sg,18
+test,hollow body,21
+test,superstrat,10
+train,acoustic guitar,53
+train,classical guitar,60
+train,dean ml,55
+train,fender jazzmaster jaguar,136
+train,fender mustang,120
+train,fender stratocaster,123
+train,fender telecaster,115
+train,gibson explorer,70
+train,gibson firebird,130
+train,gibson flying v,127
+train,gibson les paul,134
+train,gibson sg,128
+train,hollow body,167
+train,superstrat,58
+valid,acoustic guitar,18
+valid,classical guitar,8
+valid,dean ml,21
+valid,fender jazzmaster jaguar,36
+valid,fender mustang,25
+valid,fender stratocaster,25
+valid,fender telecaster,37
+valid,gibson explorer,19
+valid,gibson firebird,36
+valid,gibson flying v,41
+valid,gibson les paul,40
+valid,gibson sg,37
+valid,hollow body,61
+valid,superstrat,18

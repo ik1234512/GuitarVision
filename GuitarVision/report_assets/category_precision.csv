@@ -1,0 +1,43 @@
+method,category,precision_at_10,number_of_queries
+HSV,acoustic guitar,0.13999999999999999,5
+HSV,classical guitar,0.06666666666666668,9
+HSV,dean ml,0.13571428571428573,14
+HSV,fender jazzmaster jaguar,0.1277777777777778,18
+HSV,fender mustang,0.12173913043478261,23
+HSV,fender stratocaster,0.05,18
+HSV,fender telecaster,0.07777777777777778,18
+HSV,gibson explorer,0.03333333333333333,3
+HSV,gibson firebird,0.11904761904761907,21
+HSV,gibson flying v,0.1625,16
+HSV,gibson les paul,0.1294117647058824,17
+HSV,gibson sg,0.10555555555555557,18
+HSV,hollow body,0.15238095238095242,21
+HSV,superstrat,0.09000000000000001,10
+HOG,acoustic guitar,0.08,5
+HOG,classical guitar,0.011111111111111112,9
+HOG,dean ml,0.2071428571428572,14
+HOG,fender jazzmaster jaguar,0.3222222222222222,18
+HOG,fender mustang,0.27391304347826084,23
+HOG,fender stratocaster,0.2833333333333334,18
+HOG,fender telecaster,0.23333333333333334,18
+HOG,gibson explorer,0.20000000000000004,3
+HOG,gibson firebird,0.17142857142857146,21
+HOG,gibson flying v,0.4375,16
+HOG,gibson les paul,0.3235294117647059,17
+HOG,gibson sg,0.13333333333333336,18
+HOG,hollow body,0.3,21
+HOG,superstrat,0.16,10
+CLIP,acoustic guitar,0.8800000000000001,5
+CLIP,classical guitar,0.8444444444444446,9
+CLIP,dean ml,0.5928571428571427,14
+CLIP,fender jazzmaster jaguar,0.6444444444444444,18
+CLIP,fender mustang,0.49999999999999994,23
+CLIP,fender stratocaster,0.8166666666666668,18
+CLIP,fender telecaster,0.7777777777777778,18
+CLIP,gibson explorer,0.39999999999999997,3
+CLIP,gibson firebird,0.5714285714285714,21
+CLIP,gibson flying v,0.8,16
+CLIP,gibson les paul,0.7705882352941176,17
+CLIP,gibson sg,0.711111111111111,18
+CLIP,hollow body,0.6761904761904761,21
+CLIP,superstrat,0.55,10

@@ -1,0 +1,13 @@
+method,metric,value
+HSV,Precision@5,0.12796208530805686
+HSV,Precision@10,0.11374407582938392
+HSV,Mean intra-category similarity,0.27124475727827746
+HSV,Mean inter-category similarity,0.2694968676377605
+HOG,Precision@5,0.31563981042654027
+HOG,Precision@10,0.24549763033175354
+HOG,Mean intra-category similarity,0.40177630592807984
+HOG,Mean inter-category similarity,0.3918505872907325
+CLIP,Precision@5,0.719431279620853
+CLIP,Precision@10,0.681042654028436
+CLIP,Mean intra-category similarity,0.6614357679233613
+CLIP,Mean inter-category similarity,0.5433977861281668

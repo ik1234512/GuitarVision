@@ -1,0 +1,4 @@
+method_pair,metric,value
+HSV vs HOG,Mean top-10 Jaccard overlap,0.03278588395531156
+HSV vs CLIP,Mean top-10 Jaccard overlap,0.03365100093417262
+HOG vs CLIP,Mean top-10 Jaccard overlap,0.06812053831260617

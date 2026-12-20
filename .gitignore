@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Original dataset images
+data/raw/
+
+# Large generated feature files
+features/*.npy
+features/similarity/
+
+# Generated model/cache files
+*.pt
+*.pth
+*.bin
+.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
