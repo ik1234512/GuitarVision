@@ -199,22 +199,22 @@ structure shown below.
 ### Retrieval performance
 
 ![Retrieval performance by feature
-representation](report_assets/retrieval_performance.png)
+representation](GuitarVision/report_assets/retrieval_performance.png)
 
 ### Category-level retrieval performance
 
 ![Precision at 10 across guitar
-categories](report_assets/category_performance.png)
+categories](GuitarVision/report_assets/category_performance.png)
 
 ### Intra-category versus inter-category similarity
 
 ![Intra-category and inter-category
-similarity](report_assets/category_similarity.png)
+similarity](GuitarVision/report_assets/category_similarity.png)
 
 ### Agreement between feature representations
 
 ![Agreement between feature
-representations](report_assets/method_agreement.png)
+representations](GuitarVision/report_assets/method_agreement.png)
 
 ### Qualitative retrieval comparisons
 
@@ -224,22 +224,22 @@ and CLIP.
 #### Acoustic Guitar
 
 ![Acoustic guitar retrieval
-comparison](report_assets/retrieval_examples/acoustic_guitar_retrieval.png)
+comparison](GuitarVision/report_assets/retrieval_examples/acoustic_guitar_retrieval.png)
 
 #### Classical Guitar
 
 ![Classical guitar retrieval
-comparison](report_assets/retrieval_examples/classical_guitar_retrieval.png)
+comparison](GuitarVision/report_assets/retrieval_examples/classical_guitar_retrieval.png)
 
 #### Gibson Explorer
 
 ![Gibson Explorer retrieval
-comparison](report_assets/retrieval_examples/gibson_explorer_retrieval.png)
+comparison](GuitarVision/report_assets/retrieval_examples/gibson_explorer_retrieval.png)
 
 #### Gibson Flying V
 
 ![Gibson Flying V retrieval
-comparison](report_assets/retrieval_examples/gibson_flying_v_retrieval.png)
+comparison](GuitarVision/report_assets/retrieval_examples/gibson_flying_v_retrieval.png)
 
 ### Dataset arrangements
 
@@ -251,16 +251,16 @@ formal clustering.
 
 #### Original arrangement
 
-![Original dataset arrangement](visualizations/original_grid.jpg)
+![Original dataset arrangement](GuitarVision/visualizations/original_grid.jpg)
 
 #### Random arrangement
 
-![Random dataset arrangement](visualizations/random_grid.jpg)
+![Random dataset arrangement](GuitarVision/visualizations/random_grid.jpg)
 
 #### CLIP similarity-based arrangement
 
 ![Similarity-based dataset
-arrangement](visualizations/similarity_grid.jpg)
+arrangement](GuitarVision/visualizations/similarity_grid.jpg)
 
 ------------------------------------------------------------------------
 
