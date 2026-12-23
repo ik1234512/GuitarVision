@@ -6,8 +6,8 @@ scikit-image
 scikit-learn
 matplotlib
 seaborn
+plotly
 tqdm
-jupyter
 torch
 torchvision
 open-clip-torch
