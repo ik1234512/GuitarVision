@@ -252,16 +252,16 @@ formal clustering.
 
 #### Original arrangement
 
-![Original dataset arrangement](GuitarVision/visualizations/original_grid.jpg)
+![Original dataset arrangement](GuitarVision/visualizations/original_grid_cropped.png)
 
 #### Random arrangement
 
-![Random dataset arrangement](GuitarVision/visualizations/random_grid.jpg)
+![Random dataset arrangement](GuitarVision/visualizations/random_grid_cropped.png)
 
 #### CLIP similarity-based arrangement
 
 ![Similarity-based dataset
-arrangement](GuitarVision/visualizations/similarity_grid.jpg)
+arrangement](GuitarVision/visualizations/similarity_grid_cropped.png)
 
 ------------------------------------------------------------------------
 
