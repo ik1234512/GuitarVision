@@ -531,6 +531,3 @@ images.
 ## AI usage and project disclosure
 
  AI assistance was used during project development for guidance on implementation, debugging, code structure and interpretation of experimental results. The dataset processing, feature extraction, similarity evaluation and visualisation pipeline was executed locally as part of the project.
-
-Add the appropriate project collaboration statement and final dataset
-creator/licence attribution before submission.
