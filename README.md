@@ -16,6 +16,7 @@ The project asks:
 > when guitars are organised according to their visual characteristics
 > rather than their predefined categories?**
 
+## Video Demonstration Link: https://youtu.be/PegBvVCn7i8
 ------------------------------------------------------------------------
 
 ## Project highlights
